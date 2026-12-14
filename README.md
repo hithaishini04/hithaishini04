@@ -1,6 +1,6 @@
 <div align="center">
 
-# i'm hitha 👋
+# i'm hithaishini :)
 
 ### ISE - CIT | BUILDER | FULL - STACK DEV
 
