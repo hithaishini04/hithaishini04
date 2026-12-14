@@ -1,9 +1,8 @@
 <div align="center">
 
-# Hi, I'm Hithaishini 👋
+# i'm hitha 👋
 
-### Information Science & Engineering Student | CIT
-**Full-Stack Development · Software Engineering · Backend Systems**
+### ISE - CIT | BUILDER | FULL - STACK DEV
 
 I build practical applications, explore backend architecture, and work toward understanding how software systems function from UI to database.
 
@@ -12,17 +11,6 @@ I build practical applications, explore backend architecture, and work toward un
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hithanaidu6@gmail.com)
 
 </div>
-
----
-
-## 👩‍💻 About Me
-
-- 🎓 Information Science & Engineering student at **CIT**
-- 💻 Interested in full-stack and backend development
-- 🧠 Currently exploring application architecture, machine learning, and modern software practices
-- 🗄️ Enjoy working across UI, APIs, databases, and deployment
-- 🚀 Focused on turning ideas into practical, working solutions
-- 🌱 Always learning and improving through hands-on projects
 
 ---
 
@@ -61,17 +49,6 @@ I build practical applications, explore backend architecture, and work toward un
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
 </p>
-
----
-
-## 🎯 Areas of Interest
-
-- Full-Stack Development
-- Backend Engineering and API Development
-- Software Architecture and System Design
-- Database Design and Management
-- Machine Learning and Applied AI
-- Software Problem Solving
 
 ---
 
